@@ -1,0 +1,17 @@
+{
+  "name": "polysemic-systems",
+  "description": "Productive-ambiguity plugins from polysemic.systems.",
+  "owner": {
+    "name": "polysemic.systems",
+    "url": "https://github.com/polysemic-systems"
+  },
+  "plugins": [
+    {
+      "name": "polysemic-systems",
+      "source": "./plugins/polysemic-systems",
+      "description": "Make Claude Code surface decision-changing ambiguity and ask better questions before implementation.",
+      "category": "development",
+      "tags": ["ambiguity", "clarification", "requirements", "assumptions"]
+    }
+  ]
+}
