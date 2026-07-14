@@ -1,6 +1,9 @@
 # Polysemic Systems for Claude Code
 
-A proof-of-concept question gate for coding agents. It injects the productive-ambiguity contract on each user prompt and provides the `/polysemic-systems:productive-ambiguity` skill.
+A proof-of-concept question gate and diagnostic for coding agents. It injects the productive-ambiguity contract on each user prompt and bundles:
+
+- `/polysemic-systems:productive-ambiguity` — ask only when the answer changes the work.
+- `/polysemic-systems:diagnose-ai-system` — diagnose Hoarder, Amnesiac, and Museum failure modes and prescribe a POC.
 
 ## Local development
 

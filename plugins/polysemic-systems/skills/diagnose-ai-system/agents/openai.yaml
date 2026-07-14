@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose an AI System"
+  short_description: "Diagnose missing organs from system evidence"
+  default_prompt: "Use $diagnose-ai-system to diagnose this architecture and prescribe the missing organ."

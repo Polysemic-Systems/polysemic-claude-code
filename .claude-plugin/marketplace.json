@@ -9,7 +9,7 @@
     {
       "name": "polysemic-systems",
       "source": "./plugins/polysemic-systems",
-      "description": "Make Claude Code surface decision-changing ambiguity and ask better questions before implementation.",
+      "description": "Make Claude Code ask better questions and diagnose missing AI-system faculties from evidence.",
       "category": "development",
       "tags": ["ambiguity", "clarification", "requirements", "assumptions"]
     }

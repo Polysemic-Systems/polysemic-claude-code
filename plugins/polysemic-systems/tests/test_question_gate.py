@@ -29,6 +29,7 @@ class QuestionGateTests(unittest.TestCase):
         self.assertEqual(hook_output["hookEventName"], "UserPromptSubmit")
         self.assertIn("Do not ask the user for facts", hook_output["additionalContext"])
         self.assertIn("at most three", hook_output["additionalContext"])
+        self.assertIn("three deaths", hook_output["additionalContext"])
 
     def test_gemini_event_injects_silent_context(self) -> None:
         output = invoke({"hook_event_name": "BeforeAgent", "prompt": "Build it"})

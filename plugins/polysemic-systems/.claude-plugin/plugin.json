@@ -1,8 +1,8 @@
 {
   "name": "polysemic-systems",
   "displayName": "Polysemic Systems",
-  "version": "0.1.0",
-  "description": "Make Claude Code surface decision-changing ambiguity and ask better questions before implementation.",
+  "version": "0.2.0",
+  "description": "Make Claude Code ask better questions and diagnose missing AI-system faculties from evidence.",
   "author": {
     "name": "polysemic.systems",
     "url": "https://github.com/polysemic-systems"
@@ -10,5 +10,5 @@
   "homepage": "https://polysemic.systems/",
   "repository": "https://github.com/polysemic-systems/polysemic-claude-code",
   "license": "MIT",
-  "keywords": ["ambiguity", "clarification", "requirements", "assumptions"]
+  "keywords": ["ambiguity", "clarification", "diagnosis", "requirements", "assumptions"]
 }
