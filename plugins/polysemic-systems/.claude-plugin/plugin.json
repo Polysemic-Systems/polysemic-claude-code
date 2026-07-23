@@ -1,7 +1,7 @@
 {
   "name": "polysemic-systems",
   "displayName": "Polysemic Systems",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Make Claude Code ask better questions and diagnose missing AI-system faculties from evidence.",
   "author": {
     "name": "polysemic.systems",
